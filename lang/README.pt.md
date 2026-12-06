@@ -137,7 +137,7 @@ Independente, documentado, entregue. Aprendo criando produtos reais.
 
 <img src="../assets/generated/pt/radar-12195b23.svg" alt="Project radar" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/gravity-n-57bb4068.svg"><img src="../assets/generated/pt/gravity-c9cd2cf5.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/gravity-n-0a32e247.svg"><img src="../assets/generated/pt/gravity-9851a2a0.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
 </div>
 
@@ -489,7 +489,7 @@ Antes e ao lado do código está a música: as minhas canções, álbuns e víde
 
 <img src="../assets/generated/pt/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/telemetry-n-9398933a.svg"><img src="../assets/generated/pt/telemetry-0d473cc6.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/telemetry-n-9398933a.svg"><img src="../assets/generated/pt/telemetry-99ec118a.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
@@ -514,7 +514,7 @@ Antes e ao lado do código está a música: as minhas canções, álbuns e víde
 - [`island-crew-downloads`](https://github.com/maximiliano-olmos-developer/island-crew-downloads) — ⬇️ Downloads of the Island Crew Marketing Suite for macOS and Windows: menus, posts, ads and AI music, on your own computer. <sub>Python · [`island-crew-suite-v1.0.0-macos`](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/tag/island-crew-suite-v1.0.0-macos-arm64) · 2026-11-29</sub>
 - [`carbonuxis-ios`](https://github.com/maximiliano-olmos-developer/carbonuxis-ios) — 🌱 Carbonuxis for iOS: carbon, water and waste footprint tracking for people and companies, verifiable by design. ENODEUS suite, on the App Store. <sub>Swift · 2026-11-29</sub>
 
-<sub>Atualizado pela última vez pelo GitHub Actions: 2026-12-05 13:47 UTC</sub>
+<sub>Atualizado pela última vez pelo GitHub Actions: 2026-12-06 13:58 UTC</sub>
 
 </details>
 
