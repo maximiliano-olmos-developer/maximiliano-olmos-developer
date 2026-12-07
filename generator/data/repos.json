@@ -1,6 +1,95 @@
 {
- "generated": "2026-12-06 13:58 UTC",
+ "generated": "2026-12-07 16:21 UTC",
  "public_repos": [
+  {
+   "name": "inmueblexus",
+   "description": "",
+   "language": "TypeScript",
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "recent": [
+    {
+     "msg": "Add files via upload",
+     "date": "2026-12-07T03:26:04Z",
+     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/37b8c1690068f5eab860095ff751fc4d7871ba12"
+    }
+   ],
+   "langs": {
+    "TypeScript": 61097,
+    "Shell": 1990,
+    "JavaScript": 1261,
+    "HTML": 598
+   },
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-07T03:26:10Z",
+   "url": "https://github.com/maximiliano-olmos-developer/inmueblexus",
+   "license": "",
+   "release": null
+  },
+  {
+   "name": "ORBITALUX",
+   "description": "",
+   "language": "TypeScript",
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    0
+   ],
+   "recent": [
+    {
+     "msg": "Version 0.1.1: arreglar boton de bienvenida y anadir material de la tienda",
+     "date": "2026-12-06T21:50:12Z",
+     "url": "https://github.com/maximiliano-olmos-developer/ORBITALUX/commit/8da201d13b99ebde7c007e19009b246f1c43bfb3"
+    },
+    {
+     "msg": "Renombrar a ORBITALUX, arreglar boton de bienvenida y material de la tienda",
+     "date": "2026-12-06T18:55:52Z",
+     "url": "https://github.com/maximiliano-olmos-developer/ORBITALUX/commit/35d6e93af82c79ed4f2a0928a35375afc9bb0cb1"
+    },
+    {
+     "msg": "Completar datos del titular en la política de privacidad",
+     "date": "2026-12-06T16:39:42Z",
+     "url": "https://github.com/maximiliano-olmos-developer/ORBITALUX/commit/47e9ad5fbd1c08ede9c9008487aa1ae618f38be8"
+    }
+   ],
+   "langs": {
+    "TypeScript": 114871,
+    "PLpgSQL": 6934,
+    "CSS": 6409,
+    "Shell": 5367,
+    "JavaScript": 2797,
+    "Python": 2248,
+    "HTML": 1629
+   },
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-06T21:50:14Z",
+   "url": "https://github.com/maximiliano-olmos-developer/ORBITALUX",
+   "license": "",
+   "release": null
+  },
   {
    "name": "OIKUS",
    "description": "",
@@ -16,8 +105,8 @@
     0,
     0,
     0,
-    0,
-    1
+    1,
+    0
    ],
    "recent": [
     {
@@ -46,10 +135,10 @@
     0,
     0,
     0,
-    0,
     11,
     0,
     15,
+    0,
     0
    ],
    "recent": [
@@ -99,10 +188,10 @@
     0,
     0,
     0,
-    0,
     30,
     0,
     17,
+    0,
     0
    ],
    "recent": [
@@ -144,13 +233,13 @@
     0,
     0,
     0,
-    0,
     5,
     0,
     0,
     0,
     0,
     9,
+    0,
     0
    ],
    "recent": [
@@ -193,13 +282,13 @@
     0,
     0,
     0,
-    0,
     5,
     1,
     0,
     0,
     0,
     10,
+    0,
     0
    ],
    "recent": [
@@ -245,8 +334,8 @@
     0,
     0,
     0,
-    0,
     35,
+    0,
     0
    ],
    "recent": [
@@ -302,8 +391,8 @@
     0,
     0,
     0,
-    0,
     10,
+    0,
     0
    ],
    "recent": [
@@ -352,13 +441,13 @@
     0,
     0,
     0,
-    0,
     6,
     8,
     0,
     0,
     0,
     18,
+    0,
     0
    ],
    "recent": [
@@ -410,8 +499,8 @@
     0,
     0,
     0,
-    0,
     3,
+    0,
     0
    ],
    "recent": [
@@ -456,8 +545,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0
    ],
    "recent": [
@@ -482,7 +571,6 @@
    "description": "⚖️ Public legal pages of the Island Crew app: privacy policy, account deletion and child safety standards (18+ only, zero tolerance).",
    "language": "Python",
    "weekly": [
-    0,
     2,
     0,
     0,
@@ -493,6 +581,7 @@
     0,
     0,
     1,
+    0,
     0
    ],
    "recent": [
@@ -536,8 +625,8 @@
     0,
     0,
     0,
-    0,
     10,
+    0,
     0
    ],
    "recent": [
@@ -587,8 +676,8 @@
     0,
     0,
     0,
-    0,
     5,
+    0,
     0
    ],
    "recent": [
@@ -621,14 +710,14 @@
   }
  ],
  "languages": {
-  "Python": 3266449,
-  "TypeScript": 690888,
-  "JavaScript": 507391,
-  "HTML": 394683,
+  "Python": 3268697,
+  "TypeScript": 866856,
+  "JavaScript": 511449,
+  "HTML": 396910,
   "Swift": 271384,
-  "Shell": 88031,
-  "PLpgSQL": 81614,
-  "CSS": 37901,
+  "Shell": 95388,
+  "PLpgSQL": 88548,
+  "CSS": 44310,
   "PowerShell": 11493,
   "NSIS": 2285,
   "Dockerfile": 762,
