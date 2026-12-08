@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 16:21 UTC",
+ "generated": "2026-12-08 15:58 UTC",
  "public_repos": [
   {
    "name": "inmueblexus",
@@ -17,24 +17,34 @@
     0,
     0,
     0,
-    1
+    6
    ],
    "recent": [
     {
-     "msg": "Add files via upload",
-     "date": "2026-12-07T03:26:04Z",
-     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/37b8c1690068f5eab860095ff751fc4d7871ba12"
+     "msg": "README: botones, 6 idiomas, capturas y estado honesto",
+     "date": "2026-12-08T10:55:57Z",
+     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/9406359b1ed528bb09d1dc4b5c51a76f82509187"
+    },
+    {
+     "msg": "Capturas reales y documentación 0.2.0",
+     "date": "2026-12-08T09:44:21Z",
+     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/3cd91af8e74f7f53775df66ccaf644757b6c5e27"
+    },
+    {
+     "msg": "Capturas reales y documentación 0.2.0",
+     "date": "2026-12-08T09:40:09Z",
+     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/2ca009b9a8a18c3c620f8e8d08dd442df5c11f65"
     }
    ],
    "langs": {
-    "TypeScript": 61097,
-    "Shell": 1990,
-    "JavaScript": 1261,
+    "TypeScript": 83655,
+    "Shell": 5495,
+    "JavaScript": 1271,
     "HTML": 598
    },
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-07T03:26:10Z",
+   "pushed_at": "2026-12-08T10:55:59Z",
    "url": "https://github.com/maximiliano-olmos-developer/inmueblexus",
    "license": "",
    "release": null
@@ -711,11 +721,11 @@
  ],
  "languages": {
   "Python": 3268697,
-  "TypeScript": 866856,
-  "JavaScript": 511449,
+  "TypeScript": 889414,
+  "JavaScript": 511459,
   "HTML": 396910,
   "Swift": 271384,
-  "Shell": 95388,
+  "Shell": 98893,
   "PLpgSQL": 88548,
   "CSS": 44310,
   "PowerShell": 11493,

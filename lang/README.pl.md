@@ -137,7 +137,7 @@ Niezależnie, udokumentowane, dostarczone. Uczę się, tworząc prawdziwe produk
 
 <img src="../assets/generated/pl/radar-ad4cab2d.svg" alt="Project radar" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pl/gravity-n-ac46ca11.svg"><img src="../assets/generated/pl/gravity-6f612c4e.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pl/gravity-n-09c86874.svg"><img src="../assets/generated/pl/gravity-ccaf59ef.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
 </div>
 
@@ -202,7 +202,7 @@ Niezależnie, udokumentowane, dostarczone. Uczę się, tworząc prawdziwe produk
 
 <img src="../assets/generated/pl/pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pl/devlog-n-c060ecb5.svg"><img src="../assets/generated/pl/devlog-eb48b467.svg" alt="Development log" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pl/devlog-n-406062a5.svg"><img src="../assets/generated/pl/devlog-a67a370a.svg" alt="Development log" width="100%"></picture>
 
 </div>
 
@@ -489,7 +489,7 @@ Przed kodem i obok niego jest muzyka: moje piosenki, albumy i teledyski, od 2006
 
 <img src="../assets/generated/pl/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pl/telemetry-n-54b766b1.svg"><img src="../assets/generated/pl/telemetry-5421e234.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pl/telemetry-n-e57351a5.svg"><img src="../assets/generated/pl/telemetry-19bfe8df.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
@@ -500,7 +500,7 @@ Przed kodem i obok niego jest muzyka: moje piosenki, albumy i teledyski, od 2006
 
 <br>
 
-- [`inmueblexus`](https://github.com/maximiliano-olmos-developer/inmueblexus) <sub>TypeScript · 2026-12-07</sub>
+- [`inmueblexus`](https://github.com/maximiliano-olmos-developer/inmueblexus) <sub>TypeScript · 2026-12-08</sub>
 - [`ORBITALUX`](https://github.com/maximiliano-olmos-developer/ORBITALUX) <sub>TypeScript · 2026-12-06</sub>
 - [`OIKUS`](https://github.com/maximiliano-olmos-developer/OIKUS) <sub>— · 2026-12-05</sub>
 - [`islandcrewsuite`](https://github.com/maximiliano-olmos-developer/islandcrewsuite) — 🧰 Island Crew Marketing desktop suite: music, posts and calendar, Carta Viva menus and a monitor panel — each program in its own window on Mac and Windows. <sub>Python · 2026-11-29</sub>
@@ -516,7 +516,7 @@ Przed kodem i obok niego jest muzyka: moje piosenki, albumy i teledyski, od 2006
 - [`island-crew-downloads`](https://github.com/maximiliano-olmos-developer/island-crew-downloads) — ⬇️ Downloads of the Island Crew Marketing Suite for macOS and Windows: menus, posts, ads and AI music, on your own computer. <sub>Python · [`island-crew-suite-v1.0.0-macos`](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/tag/island-crew-suite-v1.0.0-macos-arm64) · 2026-11-29</sub>
 - [`carbonuxis-ios`](https://github.com/maximiliano-olmos-developer/carbonuxis-ios) — 🌱 Carbonuxis for iOS: carbon, water and waste footprint tracking for people and companies, verifiable by design. ENODEUS suite, on the App Store. <sub>Swift · 2026-11-29</sub>
 
-<sub>Ostatnio odświeżone przez GitHub Actions: 2026-12-07 16:21 UTC</sub>
+<sub>Ostatnio odświeżone przez GitHub Actions: 2026-12-08 15:58 UTC</sub>
 
 </details>
 
