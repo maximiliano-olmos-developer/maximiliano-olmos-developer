@@ -137,7 +137,7 @@
 
 <img src="../assets/generated/ru/radar-9e06a729.svg" alt="Project radar" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/gravity-n-32e8ee0b.svg"><img src="../assets/generated/ru/gravity-d8962e60.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/gravity-n-f152a31f.svg"><img src="../assets/generated/ru/gravity-99a8b835.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
 </div>
 
@@ -489,7 +489,7 @@ flowchart LR
 
 <img src="../assets/generated/ru/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/telemetry-n-6fa1a1a1.svg"><img src="../assets/generated/ru/telemetry-e3e35952.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ru/telemetry-n-6fa1a1a1.svg"><img src="../assets/generated/ru/telemetry-37928e25.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
@@ -516,7 +516,7 @@ flowchart LR
 - [`island-crew-downloads`](https://github.com/maximiliano-olmos-developer/island-crew-downloads) — ⬇️ Downloads of the Island Crew Marketing Suite for macOS and Windows: menus, posts, ads and AI music, on your own computer. <sub>Python · [`island-crew-suite-v1.0.0-macos`](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/tag/island-crew-suite-v1.0.0-macos-arm64) · 2026-11-29</sub>
 - [`carbonuxis-ios`](https://github.com/maximiliano-olmos-developer/carbonuxis-ios) — 🌱 Carbonuxis for iOS: carbon, water and waste footprint tracking for people and companies, verifiable by design. ENODEUS suite, on the App Store. <sub>Swift · 2026-11-29</sub>
 
-<sub>Последнее обновление через GitHub Actions: 2026-12-10 20:17 UTC</sub>
+<sub>Последнее обновление через GitHub Actions: 2026-12-11 21:29 UTC</sub>
 
 </details>
 
