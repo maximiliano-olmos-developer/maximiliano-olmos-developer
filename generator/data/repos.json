@@ -1,6 +1,160 @@
 {
- "generated": "2026-12-13 19:32 UTC",
+ "generated": "2026-12-14 21:42 UTC",
  "public_repos": [
+  {
+   "name": "island-crew-downloads",
+   "description": "⬇️ Downloads of the Island Crew Marketing Suite for macOS and Windows: menus, posts, ads and AI music, on your own computer.",
+   "language": "Python",
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10,
+    0,
+    0,
+    0
+   ],
+   "recent": [
+    {
+     "msg": "Enlaces al nuevo usuario de GitHub: maximiliano-olmos-developer",
+     "date": "2026-11-29T21:10:14Z",
+     "url": "https://github.com/maximiliano-olmos-developer/island-crew-downloads/commit/853c824148884fe6ea64ed858a4786aba8ceb998"
+    },
+    {
+     "msg": "README chino: enlace del autor en el pie",
+     "date": "2026-11-29T16:49:14Z",
+     "url": "https://github.com/maximiliano-olmos-developer/island-crew-downloads/commit/b5c98f0d5e8f5d84e0dbdb0fb4751354ff0887fb"
+    },
+    {
+     "msg": "README completo en alemán, portugués, chino, polaco y ruso (textos y gráficos traducidos)",
+     "date": "2026-11-29T16:49:05Z",
+     "url": "https://github.com/maximiliano-olmos-developer/island-crew-downloads/commit/56b904cb2db1b5e67dce478f90b5b0db0ac807ae"
+    }
+   ],
+   "langs": {
+    "Python": 98465,
+    "HTML": 11013,
+    "C": 6582,
+    "Shell": 2535
+   },
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-14T15:55:43Z",
+   "url": "https://github.com/maximiliano-olmos-developer/island-crew-downloads",
+   "license": "NOASSERTION",
+   "release": {
+    "tag": "island-crew-suite-v1.1.0-macos-arm64",
+    "name": "Island Crew Suite 1.1.0 · macOS · con Cabra Beats",
+    "url": "https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/tag/island-crew-suite-v1.1.0-macos-arm64",
+    "date": "2026-11-23T04:25:13Z"
+   }
+  },
+  {
+   "name": "islandcrewsuite",
+   "description": "🧰 Island Crew Marketing desktop suite: music, posts and calendar, Carta Viva menus and a monitor panel — each program in its own window on Mac and Windows.",
+   "language": "Python",
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    11,
+    0,
+    15,
+    0,
+    0,
+    1
+   ],
+   "recent": [
+    {
+     "msg": "Cabra Beats: el motor cabe en un Mac de 17 GB sin atascarlo, disco claro, Gemini con varia",
+     "date": "2026-12-14T09:44:23Z",
+     "url": "https://github.com/maximiliano-olmos-developer/islandcrewsuite/commit/0122f02b9e61437fc686603850007a82f528dd0b"
+    },
+    {
+     "msg": "Cabra Beats: escucha la canción terminada y la repite si se cuela otro idioma",
+     "date": "2026-11-29T23:11:52Z",
+     "url": "https://github.com/maximiliano-olmos-developer/islandcrewsuite/commit/0ec3378f09fa37ca9c59e3a7ec32b4ad3b217ab5"
+    },
+    {
+     "msg": "Cabra Beats: canciones en cualquier idioma sin mezclas (letra verificada, voz de Gemini en",
+     "date": "2026-11-29T23:10:00Z",
+     "url": "https://github.com/maximiliano-olmos-developer/islandcrewsuite/commit/a711b45542ec536756953d00fbe4c952abadcde1"
+    }
+   ],
+   "langs": {
+    "Python": 1476097,
+    "JavaScript": 225831,
+    "HTML": 219165,
+    "Shell": 35880,
+    "Swift": 21256,
+    "PLpgSQL": 16926,
+    "PowerShell": 4537,
+    "TypeScript": 1406,
+    "Batchfile": 363
+   },
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-14T09:44:25Z",
+   "url": "https://github.com/maximiliano-olmos-developer/islandcrewsuite",
+   "license": "",
+   "release": null
+  },
+  {
+   "name": "cabrasbeat",
+   "description": "🐐 Cabra Beats: the software to create your inner artist — AI songs, lyrics, cover art and music videos, uploaded to YouTube on its own. Runs on your Mac. Listen: youtube.com/@IslandCrewYT",
+   "language": "Python",
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    30,
+    0,
+    17,
+    0,
+    0,
+    1
+   ],
+   "recent": [
+    {
+     "msg": "Cabra Beats: el motor cabe en un Mac de 17 GB sin atascarlo, disco claro, Gemini con varia",
+     "date": "2026-12-14T09:44:20Z",
+     "url": "https://github.com/maximiliano-olmos-developer/cabrasbeat/commit/89500d9e761ca7d6100d2b04be89f1334038216d"
+    },
+    {
+     "msg": "Cabra Beats: escucha la canción terminada y la repite si se cuela otro idioma",
+     "date": "2026-11-29T23:11:49Z",
+     "url": "https://github.com/maximiliano-olmos-developer/cabrasbeat/commit/444a04e5e348eb08e3b9abc9d3a3bd52542a4bdc"
+    },
+    {
+     "msg": "Cabra Beats: canciones en cualquier idioma sin mezclas (letra verificada, voz de Gemini en",
+     "date": "2026-11-29T23:09:57Z",
+     "url": "https://github.com/maximiliano-olmos-developer/cabrasbeat/commit/69ea5b36e39709492768067946a49651efa96cec"
+    }
+   ],
+   "langs": {
+    "Python": 768525,
+    "HTML": 125240,
+    "Swift": 6873,
+    "Shell": 5191
+   },
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-12-14T09:44:22Z",
+   "url": "https://github.com/maximiliano-olmos-developer/cabrasbeat",
+   "license": "",
+   "release": null
+  },
   {
    "name": "inmueblexus",
    "description": "",
@@ -16,8 +170,8 @@
     0,
     0,
     0,
-    0,
-    6
+    6,
+    0
    ],
    "recent": [
     {
@@ -63,8 +217,8 @@
     0,
     0,
     0,
-    0,
     8,
+    0,
     0
    ],
    "recent": [
@@ -114,8 +268,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0
    ],
    "recent": [
@@ -134,112 +288,10 @@
    "release": null
   },
   {
-   "name": "islandcrewsuite",
-   "description": "🧰 Island Crew Marketing desktop suite: music, posts and calendar, Carta Viva menus and a monitor panel — each program in its own window on Mac and Windows.",
-   "language": "Python",
-   "weekly": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    11,
-    0,
-    15,
-    0,
-    0
-   ],
-   "recent": [
-    {
-     "msg": "Cabra Beats: escucha la canción terminada y la repite si se cuela otro idioma",
-     "date": "2026-11-29T23:11:52Z",
-     "url": "https://github.com/maximiliano-olmos-developer/islandcrewsuite/commit/0ec3378f09fa37ca9c59e3a7ec32b4ad3b217ab5"
-    },
-    {
-     "msg": "Cabra Beats: canciones en cualquier idioma sin mezclas (letra verificada, voz de Gemini en",
-     "date": "2026-11-29T23:10:00Z",
-     "url": "https://github.com/maximiliano-olmos-developer/islandcrewsuite/commit/a711b45542ec536756953d00fbe4c952abadcde1"
-    },
-    {
-     "msg": "Banner con universo visual propio: colores, tipografía y animación de este programa",
-     "date": "2026-11-29T22:43:35Z",
-     "url": "https://github.com/maximiliano-olmos-developer/islandcrewsuite/commit/74eab2842b5238b02b97558434202f1d98a54486"
-    }
-   ],
-   "langs": {
-    "Python": 1128571,
-    "JavaScript": 225831,
-    "HTML": 203827,
-    "Shell": 46134,
-    "Swift": 21256,
-    "PLpgSQL": 16926,
-    "PowerShell": 4537,
-    "TypeScript": 1406,
-    "Batchfile": 363
-   },
-   "stars": 1,
-   "forks": 0,
-   "pushed_at": "2026-11-29T23:11:54Z",
-   "url": "https://github.com/maximiliano-olmos-developer/islandcrewsuite",
-   "license": "",
-   "release": null
-  },
-  {
-   "name": "cabrasbeat",
-   "description": "🐐 Cabra Beats: the software to create your inner artist — AI songs, lyrics, cover art and music videos, uploaded to YouTube on its own. Runs on your Mac. Listen: youtube.com/@IslandCrewYT",
-   "language": "Python",
-   "weekly": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    30,
-    0,
-    17,
-    0,
-    0
-   ],
-   "recent": [
-    {
-     "msg": "Cabra Beats: escucha la canción terminada y la repite si se cuela otro idioma",
-     "date": "2026-11-29T23:11:49Z",
-     "url": "https://github.com/maximiliano-olmos-developer/cabrasbeat/commit/444a04e5e348eb08e3b9abc9d3a3bd52542a4bdc"
-    },
-    {
-     "msg": "Cabra Beats: canciones en cualquier idioma sin mezclas (letra verificada, voz de Gemini en",
-     "date": "2026-11-29T23:09:57Z",
-     "url": "https://github.com/maximiliano-olmos-developer/cabrasbeat/commit/69ea5b36e39709492768067946a49651efa96cec"
-    },
-    {
-     "msg": "Banner con universo visual propio: colores, tipografía y animación de este programa",
-     "date": "2026-11-29T22:43:25Z",
-     "url": "https://github.com/maximiliano-olmos-developer/cabrasbeat/commit/45f4da33af3a1eee738d6cb888c7a35a4e2087c7"
-    }
-   ],
-   "langs": {
-    "Python": 420999,
-    "HTML": 109902,
-    "Shell": 15445,
-    "Swift": 6873
-   },
-   "stars": 1,
-   "forks": 0,
-   "pushed_at": "2026-11-29T23:11:51Z",
-   "url": "https://github.com/maximiliano-olmos-developer/cabrasbeat",
-   "license": "",
-   "release": null
-  },
-  {
    "name": "virtual-office",
    "description": "🏢 Blank 3D virtual office with 43 AI agents, a marketing and video studio and a 24/7 cycle, ready for any project. Next.js + Supabase.",
    "language": "TypeScript",
    "weekly": [
-    0,
     0,
     0,
     0,
@@ -249,6 +301,7 @@
     0,
     0,
     9,
+    0,
     0,
     0
    ],
@@ -291,13 +344,13 @@
     0,
     0,
     0,
-    0,
     5,
     1,
     0,
     0,
     0,
     10,
+    0,
     0,
     0
    ],
@@ -343,8 +396,8 @@
     0,
     0,
     0,
-    0,
     35,
+    0,
     0,
     0
    ],
@@ -400,8 +453,8 @@
     0,
     0,
     0,
-    0,
     10,
+    0,
     0,
     0
    ],
@@ -450,13 +503,13 @@
     0,
     0,
     0,
-    0,
     6,
     8,
     0,
     0,
     0,
     18,
+    0,
     0,
     0
    ],
@@ -508,8 +561,8 @@
     0,
     0,
     0,
-    0,
     3,
+    0,
     0,
     0
    ],
@@ -554,8 +607,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0
    ],
@@ -581,7 +634,6 @@
    "description": "⚖️ Public legal pages of the Island Crew app: privacy policy, account deletion and child safety standards (18+ only, zero tolerance).",
    "language": "Python",
    "weekly": [
-    2,
     0,
     0,
     0,
@@ -591,6 +643,7 @@
     0,
     0,
     1,
+    0,
     0,
     0
    ],
@@ -622,57 +675,6 @@
    "release": null
   },
   {
-   "name": "island-crew-downloads",
-   "description": "⬇️ Downloads of the Island Crew Marketing Suite for macOS and Windows: menus, posts, ads and AI music, on your own computer.",
-   "language": "Python",
-   "weekly": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    10,
-    0,
-    0
-   ],
-   "recent": [
-    {
-     "msg": "Enlaces al nuevo usuario de GitHub: maximiliano-olmos-developer",
-     "date": "2026-11-29T21:10:14Z",
-     "url": "https://github.com/maximiliano-olmos-developer/island-crew-downloads/commit/853c824148884fe6ea64ed858a4786aba8ceb998"
-    },
-    {
-     "msg": "README chino: enlace del autor en el pie",
-     "date": "2026-11-29T16:49:14Z",
-     "url": "https://github.com/maximiliano-olmos-developer/island-crew-downloads/commit/b5c98f0d5e8f5d84e0dbdb0fb4751354ff0887fb"
-    },
-    {
-     "msg": "README completo en alemán, portugués, chino, polaco y ruso (textos y gráficos traducidos)",
-     "date": "2026-11-29T16:49:05Z",
-     "url": "https://github.com/maximiliano-olmos-developer/island-crew-downloads/commit/56b904cb2db1b5e67dce478f90b5b0db0ac807ae"
-    }
-   ],
-   "langs": {
-    "Python": 84907,
-    "HTML": 9394
-   },
-   "stars": 1,
-   "forks": 0,
-   "pushed_at": "2026-11-29T21:10:35Z",
-   "url": "https://github.com/maximiliano-olmos-developer/island-crew-downloads",
-   "license": "NOASSERTION",
-   "release": {
-    "tag": "island-crew-suite-v1.0.0-macos-arm64",
-    "name": "Island Crew Suite 1.0.0 para Mac (Apple Silicon)",
-    "url": "https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/tag/island-crew-suite-v1.0.0-macos-arm64",
-    "date": "2026-11-23T01:06:21Z"
-   }
-  },
-  {
    "name": "carbonuxis-ios",
    "description": "🌱 Carbonuxis for iOS: carbon, water and waste footprint tracking for people and companies, verifiable by design. ENODEUS suite, on the App Store.",
    "language": "Swift",
@@ -685,8 +687,8 @@
     0,
     0,
     0,
-    0,
     5,
+    0,
     0,
     0
    ],
@@ -720,15 +722,16 @@
   }
  ],
  "languages": {
-  "Python": 3268697,
+  "Python": 3977307,
   "TypeScript": 935947,
   "JavaScript": 511710,
-  "HTML": 396910,
+  "HTML": 429205,
   "Swift": 271384,
-  "Shell": 98893,
   "PLpgSQL": 88548,
+  "Shell": 80920,
   "CSS": 44310,
   "PowerShell": 11493,
+  "C": 6582,
   "NSIS": 2285,
   "Dockerfile": 762,
   "Batchfile": 363
