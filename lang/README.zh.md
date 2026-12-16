@@ -137,7 +137,7 @@
 
 <img src="../assets/generated/zh/radar-3f787105.svg" alt="Project radar" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/gravity-n-2f63af43.svg"><img src="../assets/generated/zh/gravity-bba82ab1.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/gravity-n-fa4d76f7.svg"><img src="../assets/generated/zh/gravity-cdf11e70.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
 </div>
 
@@ -489,7 +489,7 @@ flowchart LR
 
 <img src="../assets/generated/zh/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/telemetry-n-2bd7ef78.svg"><img src="../assets/generated/zh/telemetry-bb008355.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/zh/telemetry-n-2bd7ef78.svg"><img src="../assets/generated/zh/telemetry-993949ca.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
@@ -516,7 +516,7 @@ flowchart LR
 - [`island-crew-legal`](https://github.com/maximiliano-olmos-developer/island-crew-legal) — ⚖️ Public legal pages of the Island Crew app: privacy policy, account deletion and child safety standards (18+ only, zero tolerance). <sub>Python · 2026-11-29</sub>
 - [`carbonuxis-ios`](https://github.com/maximiliano-olmos-developer/carbonuxis-ios) — 🌱 Carbonuxis for iOS: carbon, water and waste footprint tracking for people and companies, verifiable by design. ENODEUS suite, on the App Store. <sub>Swift · 2026-11-29</sub>
 
-<sub>GitHub Actions 最近更新： 2026-12-14 21:42 UTC</sub>
+<sub>GitHub Actions 最近更新： 2026-12-16 00:47 UTC</sub>
 
 </details>
 
