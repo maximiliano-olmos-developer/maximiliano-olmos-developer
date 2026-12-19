@@ -137,7 +137,7 @@ Independente, documentado, entregue. Aprendo criando produtos reais.
 
 <img src="../assets/generated/pt/radar-12195b23.svg" alt="Project radar" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/gravity-n-8daa706f.svg"><img src="../assets/generated/pt/gravity-cc80893b.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/gravity-n-5dbefba1.svg"><img src="../assets/generated/pt/gravity-3d592519.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
 </div>
 
@@ -202,7 +202,7 @@ Independente, documentado, entregue. Aprendo criando produtos reais.
 
 <img src="../assets/generated/pt/pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/devlog-n-a22bd4f8.svg"><img src="../assets/generated/pt/devlog-c56ea814.svg" alt="Development log" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/devlog-n-6c81ce13.svg"><img src="../assets/generated/pt/devlog-bdaa164f.svg" alt="Development log" width="100%"></picture>
 
 </div>
 
@@ -489,7 +489,7 @@ Antes e ao lado do código está a música: as minhas canções, álbuns e víde
 
 <img src="../assets/generated/pt/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/telemetry-n-65ce0e37.svg"><img src="../assets/generated/pt/telemetry-70ef69df.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pt/telemetry-n-f39f1493.svg"><img src="../assets/generated/pt/telemetry-b8609515.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
@@ -500,10 +500,10 @@ Antes e ao lado do código está a música: as minhas canções, álbuns e víde
 
 <br>
 
+- [`inmueblexus`](https://github.com/maximiliano-olmos-developer/inmueblexus) <sub>TypeScript · 2026-12-19</sub>
 - [`island-crew-downloads`](https://github.com/maximiliano-olmos-developer/island-crew-downloads) — ⬇️ Downloads of the Island Crew Marketing Suite for macOS and Windows: menus, posts, ads and AI music, on your own computer. <sub>Python · [`island-crew-suite-v1.1.0-macos`](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/tag/island-crew-suite-v1.1.0-macos-arm64) · 2026-12-14</sub>
 - [`islandcrewsuite`](https://github.com/maximiliano-olmos-developer/islandcrewsuite) — 🧰 Island Crew Marketing desktop suite: music, posts and calendar, Carta Viva menus and a monitor panel — each program in its own window on Mac and Windows. <sub>Python · 2026-12-14</sub>
 - [`cabrasbeat`](https://github.com/maximiliano-olmos-developer/cabrasbeat) — 🐐 Cabra Beats: the software to create your inner artist — AI songs, lyrics, cover art and music videos, uploaded to YouTube on its own. Runs on your Mac. Listen: youtube.com/@IslandCrewYT <sub>Python · 2026-12-14</sub>
-- [`inmueblexus`](https://github.com/maximiliano-olmos-developer/inmueblexus) <sub>TypeScript · 2026-12-08</sub>
 - [`ORBITALUX`](https://github.com/maximiliano-olmos-developer/ORBITALUX) <sub>TypeScript · 2026-12-06</sub>
 - [`OIKUS`](https://github.com/maximiliano-olmos-developer/OIKUS) <sub>— · 2026-12-05</sub>
 - [`virtual-office`](https://github.com/maximiliano-olmos-developer/virtual-office) — 🏢 Blank 3D virtual office with 43 AI agents, a marketing and video studio and a 24/7 cycle, ready for any project. Next.js + Supabase. <sub>TypeScript · 2026-11-29</sub>
@@ -516,7 +516,7 @@ Antes e ao lado do código está a música: as minhas canções, álbuns e víde
 - [`island-crew-legal`](https://github.com/maximiliano-olmos-developer/island-crew-legal) — ⚖️ Public legal pages of the Island Crew app: privacy policy, account deletion and child safety standards (18+ only, zero tolerance). <sub>Python · 2026-11-29</sub>
 - [`carbonuxis-ios`](https://github.com/maximiliano-olmos-developer/carbonuxis-ios) — 🌱 Carbonuxis for iOS: carbon, water and waste footprint tracking for people and companies, verifiable by design. ENODEUS suite, on the App Store. <sub>Swift · 2026-11-29</sub>
 
-<sub>Atualizado pela última vez pelo GitHub Actions: 2026-12-18 10:49 UTC</sub>
+<sub>Atualizado pela última vez pelo GitHub Actions: 2026-12-19 10:21 UTC</sub>
 
 </details>
 

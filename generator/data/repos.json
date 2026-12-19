@@ -1,6 +1,54 @@
 {
- "generated": "2026-12-18 10:49 UTC",
+ "generated": "2026-12-19 10:21 UTC",
  "public_repos": [
+  {
+   "name": "inmueblexus",
+   "description": "",
+   "language": "TypeScript",
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7,
+    9
+   ],
+   "recent": [
+    {
+     "msg": "Sondeo SIGPAC: formatos declarados (json/html), reintentos ante 502, URL ows",
+     "date": "2026-12-19T09:18:37Z",
+     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/787dce680cf0675e9fbeefc0030eef6e29b928ea"
+    },
+    {
+     "msg": "Manifest: version 7.7.3 (la tienda ya tiene la 7), version_name 0.7.3",
+     "date": "2026-12-19T09:18:09Z",
+     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/1a64fb24b5b408634ec7046927111df7f350cc71"
+    },
+    {
+     "msg": "v0.7.3: fuentes sondeadas, capas IGN/SIGPAC, lema",
+     "date": "2026-12-19T08:23:38Z",
+     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/b48b5c53bf780707f3365afe340f5d9a3e6bf6e7"
+    }
+   ],
+   "langs": {
+    "TypeScript": 237363,
+    "JavaScript": 8967,
+    "Shell": 7326,
+    "HTML": 598
+   },
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-19T09:18:38Z",
+   "url": "https://github.com/maximiliano-olmos-developer/inmueblexus",
+   "license": "",
+   "release": null
+  },
   {
    "name": "island-crew-downloads",
    "description": "⬇️ Downloads of the Island Crew Marketing Suite for macOS and Windows: menus, posts, ads and AI music, on your own computer.",
@@ -152,54 +200,6 @@
    "forks": 0,
    "pushed_at": "2026-12-14T09:44:22Z",
    "url": "https://github.com/maximiliano-olmos-developer/cabrasbeat",
-   "license": "",
-   "release": null
-  },
-  {
-   "name": "inmueblexus",
-   "description": "",
-   "language": "TypeScript",
-   "weekly": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    6,
-    0
-   ],
-   "recent": [
-    {
-     "msg": "README: botones, 6 idiomas, capturas y estado honesto",
-     "date": "2026-12-08T10:55:57Z",
-     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/9406359b1ed528bb09d1dc4b5c51a76f82509187"
-    },
-    {
-     "msg": "Capturas reales y documentación 0.2.0",
-     "date": "2026-12-08T09:44:21Z",
-     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/3cd91af8e74f7f53775df66ccaf644757b6c5e27"
-    },
-    {
-     "msg": "Capturas reales y documentación 0.2.0",
-     "date": "2026-12-08T09:40:09Z",
-     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/2ca009b9a8a18c3c620f8e8d08dd442df5c11f65"
-    }
-   ],
-   "langs": {
-    "TypeScript": 130188,
-    "Shell": 5495,
-    "JavaScript": 1522,
-    "HTML": 598
-   },
-   "stars": 0,
-   "forks": 0,
-   "pushed_at": "2026-12-08T20:44:49Z",
-   "url": "https://github.com/maximiliano-olmos-developer/inmueblexus",
    "license": "",
    "release": null
   },
@@ -723,12 +723,12 @@
  ],
  "languages": {
   "Python": 3977307,
-  "TypeScript": 935947,
-  "JavaScript": 511710,
+  "TypeScript": 1043122,
+  "JavaScript": 519155,
   "HTML": 429205,
   "Swift": 271384,
   "PLpgSQL": 88548,
-  "Shell": 80920,
+  "Shell": 82751,
   "CSS": 44310,
   "PowerShell": 11493,
   "C": 6582,
