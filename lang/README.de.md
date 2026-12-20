@@ -137,7 +137,7 @@ Unabhängig, dokumentiert, ausgeliefert. Ich lerne, indem ich echte Produkte bau
 
 <img src="../assets/generated/de/radar-9338eff5.svg" alt="Project radar" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/de/gravity-n-2ad590b1.svg"><img src="../assets/generated/de/gravity-b6b54843.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/de/gravity-n-6a4de0b3.svg"><img src="../assets/generated/de/gravity-6a1d5e61.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
 </div>
 
@@ -202,7 +202,7 @@ Unabhängig, dokumentiert, ausgeliefert. Ich lerne, indem ich echte Produkte bau
 
 <img src="../assets/generated/de/pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/de/devlog-n-19409634.svg"><img src="../assets/generated/de/devlog-1ee6323d.svg" alt="Development log" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/de/devlog-n-0533548f.svg"><img src="../assets/generated/de/devlog-784bc827.svg" alt="Development log" width="100%"></picture>
 
 </div>
 
@@ -489,7 +489,7 @@ Vor und neben dem Code gibt es Musik: meine Songs, Alben und Videos, von 2006 bi
 
 <img src="../assets/generated/de/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/de/telemetry-n-9622e9cd.svg"><img src="../assets/generated/de/telemetry-a84b2c41.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/de/telemetry-n-90a68011.svg"><img src="../assets/generated/de/telemetry-3588cb25.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
@@ -516,7 +516,7 @@ Vor und neben dem Code gibt es Musik: meine Songs, Alben und Videos, von 2006 bi
 - [`island-crew-legal`](https://github.com/maximiliano-olmos-developer/island-crew-legal) — ⚖️ Public legal pages of the Island Crew app: privacy policy, account deletion and child safety standards (18+ only, zero tolerance). <sub>Python · 2026-11-29</sub>
 - [`carbonuxis-ios`](https://github.com/maximiliano-olmos-developer/carbonuxis-ios) — 🌱 Carbonuxis for iOS: carbon, water and waste footprint tracking for people and companies, verifiable by design. ENODEUS suite, on the App Store. <sub>Swift · 2026-11-29</sub>
 
-<sub>Zuletzt aktualisiert durch GitHub Actions: 2026-12-19 10:21 UTC</sub>
+<sub>Zuletzt aktualisiert durch GitHub Actions: 2026-12-20 10:26 UTC</sub>
 
 </details>
 

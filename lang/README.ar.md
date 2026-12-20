@@ -137,7 +137,7 @@
 
 <img src="../assets/generated/ar/radar-781b39ef.svg" alt="Project radar" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ar/gravity-n-13400447.svg"><img src="../assets/generated/ar/gravity-9504ba6f.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ar/gravity-n-b67ba88c.svg"><img src="../assets/generated/ar/gravity-657973b2.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
 </div>
 
@@ -202,7 +202,7 @@
 
 <img src="../assets/generated/ar/pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ar/devlog-n-f8e053f3.svg"><img src="../assets/generated/ar/devlog-23845e24.svg" alt="Development log" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ar/devlog-n-a6f815e5.svg"><img src="../assets/generated/ar/devlog-617ed7c8.svg" alt="Development log" width="100%"></picture>
 
 </div>
 
@@ -489,7 +489,7 @@ flowchart LR
 
 <img src="../assets/generated/ar/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ar/telemetry-n-d5744741.svg"><img src="../assets/generated/ar/telemetry-d7ac63d0.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ar/telemetry-n-6e4539e8.svg"><img src="../assets/generated/ar/telemetry-5e1b0ffa.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
@@ -516,7 +516,7 @@ flowchart LR
 - [`island-crew-legal`](https://github.com/maximiliano-olmos-developer/island-crew-legal) — ⚖️ Public legal pages of the Island Crew app: privacy policy, account deletion and child safety standards (18+ only, zero tolerance). <sub>Python · 2026-11-29</sub>
 - [`carbonuxis-ios`](https://github.com/maximiliano-olmos-developer/carbonuxis-ios) — 🌱 Carbonuxis for iOS: carbon, water and waste footprint tracking for people and companies, verifiable by design. ENODEUS suite, on the App Store. <sub>Swift · 2026-11-29</sub>
 
-<sub>آخر تحديث بواسطة GitHub Actions: 2026-12-19 10:21 UTC</sub>
+<sub>آخر تحديث بواسطة GitHub Actions: 2026-12-20 10:26 UTC</sub>
 
 </details>
 

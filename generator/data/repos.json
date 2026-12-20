@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 10:21 UTC",
+ "generated": "2026-12-20 10:26 UTC",
  "public_repos": [
   {
    "name": "inmueblexus",
@@ -17,34 +17,34 @@
     0,
     0,
     7,
-    9
+    13
    ],
    "recent": [
     {
-     "msg": "Sondeo SIGPAC: formatos declarados (json/html), reintentos ante 502, URL ows",
-     "date": "2026-12-19T09:18:37Z",
-     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/787dce680cf0675e9fbeefc0030eef6e29b928ea"
+     "msg": "Script de sondeo INSPIRE",
+     "date": "2026-12-19T14:49:14Z",
+     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/ab07eb2ae248bf6f03d51427caa2604f5d8bde68"
     },
     {
-     "msg": "Manifest: version 7.7.3 (la tienda ya tiene la 7), version_name 0.7.3",
-     "date": "2026-12-19T09:18:09Z",
-     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/1a64fb24b5b408634ec7046927111df7f350cc71"
+     "msg": "Prompt Bank Radar (MVP sobre v0.7.4)",
+     "date": "2026-12-19T14:47:37Z",
+     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/807a06255d028a4416d265f2f908742340c25f47"
     },
     {
-     "msg": "v0.7.3: fuentes sondeadas, capas IGN/SIGPAC, lema",
-     "date": "2026-12-19T08:23:38Z",
-     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/b48b5c53bf780707f3365afe340f5d9a3e6bf6e7"
+     "msg": "Manifest: version 10.7.4 (la tienda ya tiene la 8)",
+     "date": "2026-12-19T13:33:02Z",
+     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/0623bb1c9e460692468b872da9ba4e841089c10a"
     }
    ],
    "langs": {
-    "TypeScript": 237363,
-    "JavaScript": 8967,
+    "TypeScript": 254413,
+    "JavaScript": 13783,
     "Shell": 7326,
     "HTML": 598
    },
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-19T09:18:38Z",
+   "pushed_at": "2026-12-19T20:32:32Z",
    "url": "https://github.com/maximiliano-olmos-developer/inmueblexus",
    "license": "",
    "release": null
@@ -723,8 +723,8 @@
  ],
  "languages": {
   "Python": 3977307,
-  "TypeScript": 1043122,
-  "JavaScript": 519155,
+  "TypeScript": 1060172,
+  "JavaScript": 523971,
   "HTML": 429205,
   "Swift": 271384,
   "PLpgSQL": 88548,
