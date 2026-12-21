@@ -137,7 +137,7 @@ Niezależnie, udokumentowane, dostarczone. Uczę się, tworząc prawdziwe produk
 
 <img src="../assets/generated/pl/radar-ad4cab2d.svg" alt="Project radar" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pl/gravity-n-2fed9ad7.svg"><img src="../assets/generated/pl/gravity-2cac888c.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pl/gravity-n-56a2bebd.svg"><img src="../assets/generated/pl/gravity-3a7d2214.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
 </div>
 
@@ -202,7 +202,7 @@ Niezależnie, udokumentowane, dostarczone. Uczę się, tworząc prawdziwe produk
 
 <img src="../assets/generated/pl/pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pl/devlog-n-cbc56ec0.svg"><img src="../assets/generated/pl/devlog-9b4b3cf3.svg" alt="Development log" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pl/devlog-n-21e184f6.svg"><img src="../assets/generated/pl/devlog-099d676b.svg" alt="Development log" width="100%"></picture>
 
 </div>
 
@@ -489,7 +489,7 @@ Przed kodem i obok niego jest muzyka: moje piosenki, albumy i teledyski, od 2006
 
 <img src="../assets/generated/pl/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/pl/telemetry-n-1457b141.svg"><img src="../assets/generated/pl/telemetry-d83c8fc3.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/pl/telemetry-n-948d81a5.svg"><img src="../assets/generated/pl/telemetry-c04c7864.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
@@ -500,7 +500,7 @@ Przed kodem i obok niego jest muzyka: moje piosenki, albumy i teledyski, od 2006
 
 <br>
 
-- [`inmueblexus`](https://github.com/maximiliano-olmos-developer/inmueblexus) <sub>TypeScript · 2026-12-19</sub>
+- [`inmueblexus`](https://github.com/maximiliano-olmos-developer/inmueblexus) <sub>TypeScript · 2026-12-21</sub>
 - [`island-crew-downloads`](https://github.com/maximiliano-olmos-developer/island-crew-downloads) — ⬇️ Downloads of the Island Crew Marketing Suite for macOS and Windows: menus, posts, ads and AI music, on your own computer. <sub>Python · [`island-crew-suite-v1.1.0-macos`](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/tag/island-crew-suite-v1.1.0-macos-arm64) · 2026-12-14</sub>
 - [`islandcrewsuite`](https://github.com/maximiliano-olmos-developer/islandcrewsuite) — 🧰 Island Crew Marketing desktop suite: music, posts and calendar, Carta Viva menus and a monitor panel — each program in its own window on Mac and Windows. <sub>Python · 2026-12-14</sub>
 - [`cabrasbeat`](https://github.com/maximiliano-olmos-developer/cabrasbeat) — 🐐 Cabra Beats: the software to create your inner artist — AI songs, lyrics, cover art and music videos, uploaded to YouTube on its own. Runs on your Mac. Listen: youtube.com/@IslandCrewYT <sub>Python · 2026-12-14</sub>
@@ -516,7 +516,7 @@ Przed kodem i obok niego jest muzyka: moje piosenki, albumy i teledyski, od 2006
 - [`island-crew-legal`](https://github.com/maximiliano-olmos-developer/island-crew-legal) — ⚖️ Public legal pages of the Island Crew app: privacy policy, account deletion and child safety standards (18+ only, zero tolerance). <sub>Python · 2026-11-29</sub>
 - [`carbonuxis-ios`](https://github.com/maximiliano-olmos-developer/carbonuxis-ios) — 🌱 Carbonuxis for iOS: carbon, water and waste footprint tracking for people and companies, verifiable by design. ENODEUS suite, on the App Store. <sub>Swift · 2026-11-29</sub>
 
-<sub>Ostatnio odświeżone przez GitHub Actions: 2026-12-20 10:26 UTC</sub>
+<sub>Ostatnio odświeżone przez GitHub Actions: 2026-12-21 12:22 UTC</sub>
 
 </details>
 

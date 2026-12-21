@@ -137,7 +137,7 @@ Indipendente, documentato, consegnato. Imparo creando prodotti reali.
 
 <img src="../assets/generated/it/radar-a02e552f.svg" alt="Project radar" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/it/gravity-n-0566d95e.svg"><img src="../assets/generated/it/gravity-c1fe094c.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/it/gravity-n-8be87659.svg"><img src="../assets/generated/it/gravity-338b9223.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
 </div>
 
@@ -202,7 +202,7 @@ Indipendente, documentato, consegnato. Imparo creando prodotti reali.
 
 <img src="../assets/generated/it/pipeline.svg" alt="Animated engineering pipeline: idea to iterate" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/it/devlog-n-a0277bf2.svg"><img src="../assets/generated/it/devlog-7fb03128.svg" alt="Development log" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/it/devlog-n-b61207e9.svg"><img src="../assets/generated/it/devlog-a5e05bd4.svg" alt="Development log" width="100%"></picture>
 
 </div>
 
@@ -489,7 +489,7 @@ Prima e accanto al codice c'è la musica: le mie canzoni, i miei album e i miei 
 
 <img src="../assets/generated/it/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/it/telemetry-n-dbf9a0d0.svg"><img src="../assets/generated/it/telemetry-a8b906ae.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/it/telemetry-n-ce2f58c6.svg"><img src="../assets/generated/it/telemetry-3d194046.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
@@ -500,7 +500,7 @@ Prima e accanto al codice c'è la musica: le mie canzoni, i miei album e i miei 
 
 <br>
 
-- [`inmueblexus`](https://github.com/maximiliano-olmos-developer/inmueblexus) <sub>TypeScript · 2026-12-19</sub>
+- [`inmueblexus`](https://github.com/maximiliano-olmos-developer/inmueblexus) <sub>TypeScript · 2026-12-21</sub>
 - [`island-crew-downloads`](https://github.com/maximiliano-olmos-developer/island-crew-downloads) — ⬇️ Downloads of the Island Crew Marketing Suite for macOS and Windows: menus, posts, ads and AI music, on your own computer. <sub>Python · [`island-crew-suite-v1.1.0-macos`](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/tag/island-crew-suite-v1.1.0-macos-arm64) · 2026-12-14</sub>
 - [`islandcrewsuite`](https://github.com/maximiliano-olmos-developer/islandcrewsuite) — 🧰 Island Crew Marketing desktop suite: music, posts and calendar, Carta Viva menus and a monitor panel — each program in its own window on Mac and Windows. <sub>Python · 2026-12-14</sub>
 - [`cabrasbeat`](https://github.com/maximiliano-olmos-developer/cabrasbeat) — 🐐 Cabra Beats: the software to create your inner artist — AI songs, lyrics, cover art and music videos, uploaded to YouTube on its own. Runs on your Mac. Listen: youtube.com/@IslandCrewYT <sub>Python · 2026-12-14</sub>
@@ -516,7 +516,7 @@ Prima e accanto al codice c'è la musica: le mie canzoni, i miei album e i miei 
 - [`island-crew-legal`](https://github.com/maximiliano-olmos-developer/island-crew-legal) — ⚖️ Public legal pages of the Island Crew app: privacy policy, account deletion and child safety standards (18+ only, zero tolerance). <sub>Python · 2026-11-29</sub>
 - [`carbonuxis-ios`](https://github.com/maximiliano-olmos-developer/carbonuxis-ios) — 🌱 Carbonuxis for iOS: carbon, water and waste footprint tracking for people and companies, verifiable by design. ENODEUS suite, on the App Store. <sub>Swift · 2026-11-29</sub>
 
-<sub>Ultimo aggiornamento da GitHub Actions: 2026-12-20 10:26 UTC</sub>
+<sub>Ultimo aggiornamento da GitHub Actions: 2026-12-21 12:22 UTC</sub>
 
 </details>
 

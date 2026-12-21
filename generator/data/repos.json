@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 10:26 UTC",
+ "generated": "2026-12-21 12:22 UTC",
  "public_repos": [
   {
    "name": "inmueblexus",
@@ -15,36 +15,36 @@
     0,
     0,
     0,
-    0,
     7,
-    13
+    16,
+    3
    ],
    "recent": [
     {
-     "msg": "Script de sondeo INSPIRE",
-     "date": "2026-12-19T14:49:14Z",
-     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/ab07eb2ae248bf6f03d51427caa2604f5d8bde68"
+     "msg": "Merge: Urban Intelligence, interfaz y universo",
+     "date": "2026-12-21T11:19:44Z",
+     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/b340cc0fbe9cd1650b68cdfeb8c939cb99ccd79b"
     },
     {
-     "msg": "Prompt Bank Radar (MVP sobre v0.7.4)",
-     "date": "2026-12-19T14:47:37Z",
-     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/807a06255d028a4416d265f2f908742340c25f47"
+     "msg": "Docs: página universo orientada a conversión, cabecera sin recortes y README en 7 idiomas",
+     "date": "2026-12-21T11:06:18Z",
+     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/e2c43fe580a56d662cce5f96c19a6dd5f0a7d2a9"
     },
     {
-     "msg": "Manifest: version 10.7.4 (la tienda ya tiene la 8)",
-     "date": "2026-12-19T13:33:02Z",
-     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/0623bb1c9e460692468b872da9ba4e841089c10a"
+     "msg": "Docs: cabecera con banner y galería en los 7 README, página universo con las 16 imágenes",
+     "date": "2026-12-21T11:00:39Z",
+     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/e245bf2fc58549407c31565b51888b2e37f85822"
     }
    ],
    "langs": {
-    "TypeScript": 254413,
-    "JavaScript": 13783,
-    "Shell": 7326,
-    "HTML": 598
+    "TypeScript": 509010,
+    "JavaScript": 14317,
+    "Shell": 10119,
+    "HTML": 907
    },
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-19T20:32:32Z",
+   "pushed_at": "2026-12-21T11:19:46Z",
    "url": "https://github.com/maximiliano-olmos-developer/inmueblexus",
    "license": "",
    "release": null
@@ -61,8 +61,8 @@
     0,
     0,
     0,
-    0,
     10,
+    0,
     0,
     0,
     0
@@ -112,13 +112,13 @@
     0,
     0,
     0,
-    0,
     11,
     0,
     15,
     0,
     0,
-    1
+    1,
+    0
    ],
    "recent": [
     {
@@ -165,13 +165,13 @@
     0,
     0,
     0,
-    0,
     30,
     0,
     17,
     0,
     0,
-    1
+    1,
+    0
    ],
    "recent": [
     {
@@ -216,8 +216,8 @@
     0,
     0,
     0,
-    0,
     8,
+    0,
     0,
     0
    ],
@@ -267,8 +267,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0
    ],
@@ -294,13 +294,13 @@
    "weekly": [
     0,
     0,
-    0,
     5,
     0,
     0,
     0,
     0,
     9,
+    0,
     0,
     0,
     0
@@ -343,13 +343,13 @@
    "weekly": [
     0,
     0,
-    0,
     5,
     1,
     0,
     0,
     0,
     10,
+    0,
     0,
     0,
     0
@@ -395,8 +395,8 @@
     0,
     0,
     0,
-    0,
     35,
+    0,
     0,
     0,
     0
@@ -452,8 +452,8 @@
     0,
     0,
     0,
-    0,
     10,
+    0,
     0,
     0,
     0
@@ -502,13 +502,13 @@
    "weekly": [
     0,
     0,
-    0,
     6,
     8,
     0,
     0,
     0,
     18,
+    0,
     0,
     0,
     0
@@ -560,8 +560,8 @@
     0,
     0,
     0,
-    0,
     3,
+    0,
     0,
     0,
     0
@@ -606,8 +606,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0
@@ -641,8 +641,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0
@@ -686,8 +686,8 @@
     0,
     0,
     0,
-    0,
     5,
+    0,
     0,
     0,
     0
@@ -723,12 +723,12 @@
  ],
  "languages": {
   "Python": 3977307,
-  "TypeScript": 1060172,
-  "JavaScript": 523971,
-  "HTML": 429205,
+  "TypeScript": 1314769,
+  "JavaScript": 524505,
+  "HTML": 429514,
   "Swift": 271384,
   "PLpgSQL": 88548,
-  "Shell": 82751,
+  "Shell": 85544,
   "CSS": 44310,
   "PowerShell": 11493,
   "C": 6582,
