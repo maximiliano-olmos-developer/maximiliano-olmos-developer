@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 12:22 UTC",
+ "generated": "2026-12-22 12:08 UTC",
  "public_repos": [
   {
    "name": "inmueblexus",
@@ -17,9 +17,14 @@
     0,
     7,
     16,
-    3
+    4
    ],
    "recent": [
+    {
+     "msg": "Web: dolor del comprador, prueba interactiva, comparador y FAQ; README con desplegables",
+     "date": "2026-12-21T12:32:56Z",
+     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/4d55e1bb9fe2e29821e3ca2e6b35d77022666d05"
+    },
     {
      "msg": "Merge: Urban Intelligence, interfaz y universo",
      "date": "2026-12-21T11:19:44Z",
@@ -29,11 +34,6 @@
      "msg": "Docs: página universo orientada a conversión, cabecera sin recortes y README en 7 idiomas",
      "date": "2026-12-21T11:06:18Z",
      "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/e2c43fe580a56d662cce5f96c19a6dd5f0a7d2a9"
-    },
-    {
-     "msg": "Docs: cabecera con banner y galería en los 7 README, página universo con las 16 imágenes",
-     "date": "2026-12-21T11:00:39Z",
-     "url": "https://github.com/maximiliano-olmos-developer/inmueblexus/commit/e245bf2fc58549407c31565b51888b2e37f85822"
     }
    ],
    "langs": {
@@ -44,7 +44,7 @@
    },
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-21T11:19:46Z",
+   "pushed_at": "2026-12-21T12:33:08Z",
    "url": "https://github.com/maximiliano-olmos-developer/inmueblexus",
    "license": "",
    "release": null
