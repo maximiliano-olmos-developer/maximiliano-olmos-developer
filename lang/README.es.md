@@ -137,7 +137,7 @@ Independiente, documentado, entregado. Aprendo creando productos reales.
 
 <img src="../assets/generated/es/radar-a9ed9563.svg" alt="Project radar" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/es/gravity-n-8efb7650.svg"><img src="../assets/generated/es/gravity-3bf02246.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/es/gravity-n-442eee0e.svg"><img src="../assets/generated/es/gravity-ccc975bf.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
 </div>
 
@@ -489,7 +489,7 @@ Antes y a la vez que el código está la música: mis canciones, discos y vídeo
 
 <img src="../assets/generated/es/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/es/telemetry-n-fadfabb9.svg"><img src="../assets/generated/es/telemetry-584d5fe8.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/es/telemetry-n-fadfabb9.svg"><img src="../assets/generated/es/telemetry-4cf6ba00.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
@@ -516,7 +516,7 @@ Antes y a la vez que el código está la música: mis canciones, discos y vídeo
 - [`island-crew-legal`](https://github.com/maximiliano-olmos-developer/island-crew-legal) — ⚖️ Public legal pages of the Island Crew app: privacy policy, account deletion and child safety standards (18+ only, zero tolerance). <sub>Python · 2026-11-29</sub>
 - [`carbonuxis-ios`](https://github.com/maximiliano-olmos-developer/carbonuxis-ios) — 🌱 Carbonuxis for iOS: carbon, water and waste footprint tracking for people and companies, verifiable by design. ENODEUS suite, on the App Store. <sub>Swift · 2026-11-29</sub>
 
-<sub>Última actualización por GitHub Actions: 2026-12-22 12:08 UTC</sub>
+<sub>Última actualización por GitHub Actions: 2026-12-23 11:51 UTC</sub>
 
 </details>
 
