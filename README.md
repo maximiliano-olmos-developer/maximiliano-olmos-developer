@@ -137,7 +137,7 @@ Independent, documented, shipped. I learn by creating real products.
 
 <img src="assets/generated/radar-69a21ee6.svg" alt="Project radar" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="assets/generated/gravity-n-7af73c9d.svg"><img src="assets/generated/gravity-8daadeb1.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="assets/generated/gravity-n-e42ed570.svg"><img src="assets/generated/gravity-0860db02.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
 </div>
 
@@ -489,7 +489,7 @@ Before and alongside the code there is music: my songs, albums and videos, from 
 
 <img src="assets/generated/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="assets/generated/telemetry-n-2fafe6a7.svg"><img src="assets/generated/telemetry-47be20e8.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="assets/generated/telemetry-n-2fafe6a7.svg"><img src="assets/generated/telemetry-f0d80679.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/snake-dark.svg"><img alt="Contribution snake" src="assets/generated/snake.svg" width="100%"></picture>
 
@@ -516,7 +516,7 @@ Before and alongside the code there is music: my songs, albums and videos, from 
 - [`island-crew-legal`](https://github.com/maximiliano-olmos-developer/island-crew-legal) — ⚖️ Public legal pages of the Island Crew app: privacy policy, account deletion and child safety standards (18+ only, zero tolerance). <sub>Python · 2026-11-29</sub>
 - [`carbonuxis-ios`](https://github.com/maximiliano-olmos-developer/carbonuxis-ios) — 🌱 Carbonuxis for iOS: carbon, water and waste footprint tracking for people and companies, verifiable by design. ENODEUS suite, on the App Store. <sub>Swift · 2026-11-29</sub>
 
-<sub>Last refreshed by GitHub Actions: 2026-12-24 11:57 UTC</sub>
+<sub>Last refreshed by GitHub Actions: 2026-12-25 11:49 UTC</sub>
 
 </details>
 
