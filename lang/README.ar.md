@@ -137,7 +137,7 @@
 
 <img src="../assets/generated/ar/radar-781b39ef.svg" alt="Project radar" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ar/gravity-n-3c07e44e.svg"><img src="../assets/generated/ar/gravity-10f71f96.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ar/gravity-n-f391d887.svg"><img src="../assets/generated/ar/gravity-7e753f96.svg" alt="Software gravity: public repositories as orbiting bodies" width="100%"></picture>
 
 </div>
 
@@ -489,7 +489,7 @@ flowchart LR
 
 <img src="../assets/generated/ar/stats.svg" alt="Verified GitHub metrics generated from the GitHub API" width="100%">
 
-<picture><source media="(max-width: 700px)" srcset="../assets/generated/ar/telemetry-n-5a7fad24.svg"><img src="../assets/generated/ar/telemetry-8adcf9e0.svg" alt="Development telemetry" width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="../assets/generated/ar/telemetry-n-5a7fad24.svg"><img src="../assets/generated/ar/telemetry-fa85f8f6.svg" alt="Development telemetry" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/generated/snake-dark.svg"><img alt="Contribution snake" src="../assets/generated/snake.svg" width="100%"></picture>
 
@@ -516,7 +516,7 @@ flowchart LR
 - [`island-crew-legal`](https://github.com/maximiliano-olmos-developer/island-crew-legal) — ⚖️ Public legal pages of the Island Crew app: privacy policy, account deletion and child safety standards (18+ only, zero tolerance). <sub>Python · 2026-11-29</sub>
 - [`carbonuxis-ios`](https://github.com/maximiliano-olmos-developer/carbonuxis-ios) — 🌱 Carbonuxis for iOS: carbon, water and waste footprint tracking for people and companies, verifiable by design. ENODEUS suite, on the App Store. <sub>Swift · 2026-11-29</sub>
 
-<sub>آخر تحديث بواسطة GitHub Actions: 2026-12-25 11:49 UTC</sub>
+<sub>آخر تحديث بواسطة GitHub Actions: 2026-12-26 11:18 UTC</sub>
 
 </details>
 
